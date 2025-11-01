@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: cursive, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("img.jpg") no-repeat center fixed;
+  background-size: cover;
+  flex-direction: column;
+}
+
+
+.logo {
+  color: #f9f8f8;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 50px;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(8px);
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.login-nav-btn {
+  background: #0e0e0e;
+  color: #000;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-nav-btn:hover {
+  background: #f2c37d;
+}
+
+.login-container {
+  margin-top: 120px; 
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  width: 350px;
+  text-align: center;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.4);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #fff;
+  font-size: 28px;
+}
+
+.input-box {
+  position: relative;
+  margin: 20px 0;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  padding-right: 40px;
+  border: none;
+  border-radius: 25px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #111111;
+  font-size: 14px;
+}
+
+.input-box input::placeholder {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.input-box i {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.options a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #eee;
+}
+
+.register-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.register-link a {
+  color: #131212;
+  font-weight: 600;
+  text-decoration: none;
+}
